@@ -1,0 +1,39 @@
+# Sanitized LLaMA-Factory SFT config.
+# This file is for portfolio demonstration only.
+# Replace model_name_or_path with your local Qwen3-8B path before running.
+
+stage: sft
+do_train: true
+
+model_name_or_path: /path/to/Qwen3-8B
+dataset: synthetic_work_ticket
+dataset_dir: ./data
+template: qwen
+
+finetuning_type: lora
+lora_target: q_proj,v_proj
+lora_rank: 32
+lora_alpha: 128
+
+output_dir: ./saves/Qwen3-8B/lora/demo_sft
+
+cutoff_len: 1780
+preprocessing_num_workers: 8
+dataloader_num_workers: 4
+
+per_device_train_batch_size: 2
+gradient_accumulation_steps: 8
+
+learning_rate: 5.0e-5
+lr_scheduler_type: cosine
+warmup_steps: 20
+num_train_epochs: 1.0
+
+logging_steps: 5
+save_steps: 100
+plot_loss: true
+
+bf16: true
+gradient_checkpointing: true
+flash_attn: fa2
+overwrite_output_dir: true

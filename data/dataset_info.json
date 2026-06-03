@@ -1,0 +1,11 @@
+{
+  "synthetic_work_ticket": {
+    "file_name": "synthetic_samples.json",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  }
+}
