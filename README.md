@@ -88,15 +88,15 @@ The main training setup used LLaMA-Factory with Qwen3-8B.
 
 ### Task 1 Independent Fine-tuning
 
-![Task 1 Training Loss](assets/loss_curve_task1.png)
+![Task 1 Training Loss](assets/loss_curve_task1_01.png)
 
 ### Task 2 Independent Fine-tuning
 
-![Task 2 Training Loss](assets/loss_curve_task2.png)
+![Task 2 Training Loss](assets/loss_curve_task1_01.png)
 
 ### Joint Fine-tuning
 
-![Joint Fine-tuning Loss](assets/loss_curve_fixepoch2.png)
+![Joint Fine-tuning Loss](assets/loss_curve_fixepoch2_01.png)
 
 ## Evaluation Results
 
